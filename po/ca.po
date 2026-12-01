@@ -15,8 +15,8 @@ msgstr ""
 "Project-Id-Version: NetworkManager\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/network-manager-applet/"
 "issues\n"
-"POT-Creation-Date: 2024-08-06 04:11+0000\n"
-"PO-Revision-Date: 2025-04-06 00:11+0200\n"
+"POT-Creation-Date: 2026-01-21 16:15+0000\n"
+"PO-Revision-Date: 2026-11-29 13:10+0100\n"
 "Last-Translator: Jordi Mas i Hernàndez <jmas@softcatala.org>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -24,51 +24,29 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Poedit 2.4.2\n"
+"X-Generator: Poedit 3.6\n"
 
-#: nm-applet.desktop.in:3 src/applet.c:3280
+#: nm-applet.desktop.in:2 src/applet.c:3293
 msgid "NetworkManager Applet"
 msgstr "Miniaplicació NetworkManager"
 
-#: nm-applet.desktop.in:4
+#: nm-applet.desktop.in:3
 msgid "Manage your network connections"
 msgstr "Gestioneu les connexions de xarxa"
 
-#: nm-connection-editor.appdata.xml.in:7
-msgid "NetworkManager"
-msgstr "NetworkManager"
-
-#: nm-connection-editor.appdata.xml.in:8
-msgid "NetworkManager connection editor"
-msgstr "Editor de connexions del NetworkManager"
-
-#: nm-connection-editor.appdata.xml.in:11
-msgid ""
-"NetworkManager is a system service for managing and configuring your network "
-"connections and devices."
-msgstr ""
-"El NetworkManager és un servei de sistema per a gestionar i configurar les "
-"vostres connexions de xarxa i els vostres dispositius."
-
-#: nm-connection-editor.appdata.xml.in:13
-msgid ""
-"The nm-connection-editor program works with NetworkManager to create and "
-"edit existing connection profiles for NetworkManager."
-msgstr ""
-"El programa nm-connection-editor funciona amb el NetworkManager per a crear "
-"i editar perfils existents de connexions per al NetworkManager."
-
-#: nm-connection-editor.appdata.xml.in:27
-msgid "The NetworkManager Developers"
-msgstr "Els desenvolupadors del NetworkManager"
-
-#: nm-connection-editor.desktop.in:3
+#: nm-connection-editor.desktop.in:2
+#: org.gnome.nm-connection-editor.metainfo.xml.in:7
 msgid "Advanced Network Configuration"
 msgstr "Configuració de xarxa avançada"
 
-#: nm-connection-editor.desktop.in:4
+#: nm-connection-editor.desktop.in:3
 msgid "Manage and change your network connection settings"
 msgstr "Gestioneu i modifiqueu els paràmetres de connexió de xarxa"
+
+#: nm-connection-editor.desktop.in:14
+#: src/connection-editor/ce-new-connection.ui:27
+msgid "New Connection"
+msgstr "Connexió nova"
 
 #: org.gnome.nm-applet.gschema.xml.in:6
 msgid "Disable connected notifications"
@@ -111,8 +89,8 @@ msgstr "Suprimeix les notificacions de xarxes disponibles"
 msgid ""
 "Set this to true to disable notifications when Wi-Fi networks are available."
 msgstr ""
-"Establiu-lo com a cert per a desactivar les notificacions quan hi hagi xarxes "
-"Wifi disponibles."
+"Establiu-lo com a cert per a desactivar les notificacions quan hi hagi "
+"xarxes Wifi disponibles."
 
 #: org.gnome.nm-applet.gschema.xml.in:26
 msgid "Stamp"
@@ -155,6 +133,30 @@ msgid "Set to FALSE to disable displaying the applet in the notification area."
 msgstr ""
 "Establiu-lo a «FALSE» per a desactivar la presència de la miniaplicació a "
 "l'àrea de notificació."
+
+#: org.gnome.nm-connection-editor.metainfo.xml.in:8
+msgid "NetworkManager connection editor"
+msgstr "Editor de connexions del NetworkManager"
+
+#: org.gnome.nm-connection-editor.metainfo.xml.in:11
+msgid ""
+"NetworkManager is a system service for managing and configuring your network "
+"connections and devices."
+msgstr ""
+"El NetworkManager és un servei de sistema per a gestionar i configurar les "
+"vostres connexions de xarxa i els vostres dispositius."
+
+#: org.gnome.nm-connection-editor.metainfo.xml.in:13
+msgid ""
+"The nm-connection-editor program works with NetworkManager to create and "
+"edit existing connection profiles for NetworkManager."
+msgstr ""
+"El programa nm-connection-editor funciona amb el NetworkManager per a crear "
+"i editar perfils existents de connexions per al NetworkManager."
+
+#: org.gnome.nm-connection-editor.metainfo.xml.in:29
+msgid "The NetworkManager Developers"
+msgstr "Els desenvolupadors del NetworkManager"
 
 #: shared/nm-utils/nm-shared-utils.c:793
 #, c-format
@@ -209,14 +211,14 @@ msgstr "Autenticació 802.1X"
 #: src/connection-editor/ce-page-wireguard.ui:41
 #: src/connection-editor/ce-ppp-auth-methods.ui:28
 #: src/connection-editor/connection-helpers.c:332
-#: src/connection-editor/connection-helpers.c:795
+#: src/connection-editor/connection-helpers.c:809
 #: src/connection-editor/nm-connection-editor.ui:197
 #: src/connection-editor/page-bluetooth.c:293
 #: src/connection-editor/page-mobile.c:530
 #: src/connection-editor/page-proxy.c:107
 #: src/connection-editor/page-team-port.c:192
 #: src/connection-editor/page-team.c:329
-#: src/connection-editor/vpn-helpers.c:198 src/gsm-unlock.ui:28
+#: src/connection-editor/vpn-helpers.c:193 src/gsm-unlock.ui:28
 #: src/mobile-helpers.c:451
 msgid "_Cancel"
 msgstr "_Cancel·la"
@@ -229,15 +231,15 @@ msgstr "C_onnecta"
 msgid "_Network name"
 msgstr "Nom de _xarxa"
 
-#: src/ap-menu-item.c:68
+#: src/ap-menu-item.c:67
 msgid "ad-hoc"
 msgstr "ad hoc"
 
-#: src/ap-menu-item.c:73
+#: src/ap-menu-item.c:72
 msgid "secure."
 msgstr "segur."
 
-#: src/ap-menu-item.c:77
+#: src/ap-menu-item.c:76
 msgid "insecure."
 msgstr "insegur."
 
@@ -276,7 +278,7 @@ msgid "New Mobile Broadband connection…"
 msgstr "Connexió de banda ampla mòbil nova…"
 
 #: src/applet-device-broadband.c:813 src/applet-device-bt.c:75
-#: src/applet-device-ethernet.c:124 src/applet-device-wifi.c:1251
+#: src/applet-device-ethernet.c:124 src/applet-device-wifi.c:1269
 msgid "Connection Established"
 msgstr "S'ha establert la connexió"
 
@@ -316,7 +318,7 @@ msgid "User authentication required for mobile broadband connection “%s”…"
 msgstr ""
 "Cal l'autenticació d'usuari per a la connexió de banda ampla mòbil «%s»…"
 
-#: src/applet-device-bt.c:113 src/applet.c:2510 src/mobile-helpers.c:593
+#: src/applet-device-bt.c:113 src/applet.c:2512 src/mobile-helpers.c:593
 #, c-format
 msgid "Requesting a network address for “%s”…"
 msgstr "S'està sol·licitant una adreça de xarxa per a «%s»…"
@@ -405,99 +407,99 @@ msgstr "_Connecta't a la xarxa sense fil oculta…"
 msgid "Create _New Wi-Fi Network…"
 msgstr "Crea una xarxa sense fil _nova…"
 
-#: src/applet-device-wifi.c:341
+#: src/applet-device-wifi.c:354
 msgid "(none)"
 msgstr "(cap)"
 
-#: src/applet-device-wifi.c:523 src/applet-device-wifi.c:1349
+#: src/applet-device-wifi.c:536 src/applet-device-wifi.c:1367
 msgid "Failed to add new connection"
 msgstr "No s'ha pogut afegir una connexió nova"
 
-#: src/applet-device-wifi.c:524
+#: src/applet-device-wifi.c:537
 msgid "Insufficient privileges."
 msgstr "Privilegis insuficients."
 
-#: src/applet-device-wifi.c:526 src/applet-device-wifi.c:1332
-#: src/applet-device-wifi.c:1352 src/applet.c:414 src/applet.c:497
+#: src/applet-device-wifi.c:539 src/applet-device-wifi.c:1350
+#: src/applet-device-wifi.c:1370 src/applet.c:414 src/applet.c:497
 msgid "Connection failure"
 msgstr "Ha fallat la connexió"
 
-#: src/applet-device-wifi.c:827
+#: src/applet-device-wifi.c:839
 #, c-format
 msgid "Wi-Fi Networks (%s)"
 msgstr "Xarxes sense fil (%s)"
 
-#: src/applet-device-wifi.c:829
+#: src/applet-device-wifi.c:841
 #, c-format
 msgid "Wi-Fi Network (%s)"
 msgstr "Xarxa sense fil (%s)"
 
-#: src/applet-device-wifi.c:831
+#: src/applet-device-wifi.c:843
 msgid "Wi-Fi Network"
 msgid_plural "Wi-Fi Networks"
 msgstr[0] "Xarxa sense fil"
 msgstr[1] "Xarxes sense fil"
 
-#: src/applet-device-wifi.c:860
+#: src/applet-device-wifi.c:872
 msgid "Wi-Fi is disabled"
 msgstr "Les xarxes sense fil estan inhabilitades"
 
-#: src/applet-device-wifi.c:861
+#: src/applet-device-wifi.c:873
 msgid "Wi-Fi is disabled by hardware switch"
 msgstr "L'interruptor de maquinari ha inhabilitat la xarxa sense fil"
 
-#: src/applet-device-wifi.c:887
+#: src/applet-device-wifi.c:899
 msgid "_Available networks"
 msgstr "_Xarxes disponibles"
 
-#: src/applet-device-wifi.c:1066
+#: src/applet-device-wifi.c:1084
 msgid "Wi-Fi Networks Available"
 msgstr "Hi ha xarxes sense fil disponibles"
 
-#: src/applet-device-wifi.c:1067
+#: src/applet-device-wifi.c:1085
 msgid "Use the network menu to connect to a Wi-Fi network"
 msgstr "Utilitzeu el menú de xarxa per a connectar-vos a una xarxa sense fil"
 
-#: src/applet-device-wifi.c:1249
+#: src/applet-device-wifi.c:1267
 #, c-format
 msgid "You are now connected to the Wi-Fi network “%s”."
 msgstr "Esteu connectat a la xarxa sense fil «%s»."
 
-#: src/applet-device-wifi.c:1286
+#: src/applet-device-wifi.c:1304
 #, c-format
 msgid "Preparing Wi-Fi network connection “%s”…"
 msgstr "S'està preparant la connexió de xarxa sense fil «%s»…"
 
-#: src/applet-device-wifi.c:1289
+#: src/applet-device-wifi.c:1307
 #, c-format
 msgid "Configuring Wi-Fi network connection “%s”…"
 msgstr "S'està configurant la connexió de xarxa sense fil «%s»…"
 
-#: src/applet-device-wifi.c:1292
+#: src/applet-device-wifi.c:1310
 #, c-format
 msgid "User authentication required for Wi-Fi network “%s”…"
 msgstr "Cal l'autenticació d'usuari per a la connexió de xarxa sense fil «%s»…"
 
-#: src/applet-device-wifi.c:1295
+#: src/applet-device-wifi.c:1313
 #, c-format
 msgid "Requesting a Wi-Fi network address for “%s”…"
 msgstr "S'està sol·licitant una adreça de xarxa sense fil per a «%s»…"
 
-#: src/applet-device-wifi.c:1306
+#: src/applet-device-wifi.c:1324
 #, c-format
 msgid "Wi-Fi network connection “%s” active: %s (%d%%)"
 msgstr "La connexió de xarxa sense fil «%s» és activa: %s (%d%%)"
 
-#: src/applet-device-wifi.c:1310
+#: src/applet-device-wifi.c:1328
 #, c-format
 msgid "Wi-Fi network connection “%s” active"
 msgstr "La connexió de xarxa sense fil «%s» és activa"
 
-#: src/applet-device-wifi.c:1329
+#: src/applet-device-wifi.c:1347
 msgid "Failed to activate connection"
 msgstr "Ha fallat l'activació de la connexió"
 
-#: src/applet-device-wifi.c:1330 src/applet-device-wifi.c:1350 src/applet.c:412
+#: src/applet-device-wifi.c:1348 src/applet-device-wifi.c:1368 src/applet.c:412
 #: src/applet.c:463 src/applet.c:495
 msgid "Unknown error"
 msgstr "Error desconegut"
@@ -655,7 +657,7 @@ msgstr "IPv6"
 msgid "Hotspot"
 msgstr "Punt d'accés Wi-Fi"
 
-#: src/applet-dialogs.c:724 src/applet.c:3166
+#: src/applet-dialogs.c:724 src/applet.c:3169
 msgid "Network"
 msgstr "Xarxa"
 
@@ -715,7 +717,9 @@ msgstr "Lloc web del NetworkManager"
 
 #: src/applet-dialogs.c:1137
 msgid "translator-credits"
-msgstr "Carles Ferrando Garcia <carles.ferrando@gmail.com>"
+msgstr ""
+"Carles Ferrando Garcia <carles.ferrando@gmail.com>\n"
+"Victor Dargallo <victordargallo@disroot.org>"
 
 #: src/applet-dialogs.c:1147
 msgid ""
@@ -1029,7 +1033,7 @@ msgstr "_Afegeix una connexió VPN…"
 msgid "NetworkManager is not running…"
 msgstr "No s'està executant el NetworkManager…"
 
-#: src/applet.c:1573 src/applet.c:2641
+#: src/applet.c:1573 src/applet.c:2644
 msgid "Networking disabled"
 msgstr "S'ha inhabilitat la gestió de xarxes"
 
@@ -1067,54 +1071,55 @@ msgstr "Edita les connexions…"
 msgid "_About"
 msgstr "_Quant a"
 
-#: src/applet.c:2161
+#: src/applet.c:2169
 #, c-format
 msgid "You are now connected to “%s”."
 msgstr "Esteu connectat a «%s»."
 
-#: src/applet.c:2201
+#: src/applet.c:2209
 msgid "Disconnected"
 msgstr "Desconnectat"
 
-#: src/applet.c:2202
+#: src/applet.c:2210
 msgid "The network connection has been disconnected."
 msgstr "S'ha desconnectat la connexió de xarxa."
 
-#: src/applet.c:2504
+#: src/applet.c:2506
 #, c-format
 msgid "Preparing network connection “%s”…"
 msgstr "S'està preparant la connexió de xarxa «%s»…"
 
-#: src/applet.c:2507
+#: src/applet.c:2509
 #, c-format
 msgid "User authentication required for network connection “%s”…"
 msgstr "Cal l'autenticació d'usuari per a la connexió de xarxa «%s»…"
 
-#: src/applet.c:2513
+#: src/applet.c:2515
 #, c-format
 msgid "Network connection “%s” active"
 msgstr "La connexió de xarxa «%s» és activa"
 
-#: src/applet.c:2586
+#: src/applet.c:2588
 #, c-format
 msgid "Starting VPN connection “%s”…"
 msgstr "S'està iniciant la connexió VPN «%s»…"
 
-#: src/applet.c:2589
+#: src/applet.c:2591
 #, c-format
 msgid "User authentication required for VPN connection “%s”…"
 msgstr "Cal l'autenticació d'usuari per a la connexió VPN «%s»…"
 
-#: src/applet.c:2592
+#: src/applet.c:2594
 #, c-format
 msgid "Requesting a VPN address for “%s”…"
 msgstr "S'està sol·licitant una adreça de xarxa per a la xarxa VPN «%s»…"
 
-#: src/applet.c:2595
+#: src/applet.c:2597
+#, c-format
 msgid "VPN connection active"
 msgstr "La connexió VPN és activa"
 
-#: src/applet.c:2645
+#: src/applet.c:2648
 msgid "No network connection"
 msgstr "No hi ha cap connexió de xarxa"
 
@@ -1147,7 +1152,7 @@ msgstr "_Afegeix"
 #: src/connection-editor/ce-page-ip6.ui:199
 #: src/connection-editor/ce-page-team.ui:262
 #: src/connection-editor/ce-page-wireguard.ui:617
-#: src/connection-editor/connection-helpers.c:796
+#: src/connection-editor/connection-helpers.c:810
 #: src/connection-editor/nm-connection-list.ui:101
 msgid "_Delete"
 msgstr "_Suprimeix"
@@ -1486,6 +1491,7 @@ msgstr "Grups prioritaris"
 #: src/connection-editor/ce-page-dcb.ui:465 src/connection-editor/ce-page.c:111
 #: src/connection-editor/page-wifi.c:144 src/connection-editor/page-wifi.c:148
 #: src/connection-editor/page-wifi.c:169
+#, c-format
 msgid "default"
 msgstr "predeterminat"
 
@@ -3332,7 +3338,7 @@ msgid "WireGuard"
 msgstr "WireGuard"
 
 #: src/connection-editor/connection-helpers.c:112
-#: src/connection-editor/connection-helpers.c:422
+#: src/connection-editor/connection-helpers.c:426
 #: src/connection-editor/page-vpn.c:92
 msgid "VPN"
 msgstr "VPN"
@@ -3364,20 +3370,20 @@ msgstr "Seleccioneu el fitxer a importar"
 msgid "_Open"
 msgstr "_Obre"
 
-#: src/connection-editor/connection-helpers.c:364
+#: src/connection-editor/connection-helpers.c:368
 msgid "Hardware"
 msgstr "Maquinari"
 
-#: src/connection-editor/connection-helpers.c:391
+#: src/connection-editor/connection-helpers.c:395
 msgid "Virtual"
 msgstr "Virtual"
 
-#: src/connection-editor/connection-helpers.c:540
-#: src/connection-editor/connection-helpers.c:542
+#: src/connection-editor/connection-helpers.c:554
+#: src/connection-editor/connection-helpers.c:556
 msgid "Import a saved VPN configuration…"
 msgstr "Importa una configuració VPN…"
 
-#: src/connection-editor/connection-helpers.c:572
+#: src/connection-editor/connection-helpers.c:586
 msgid ""
 "The connection editor dialog could not be initialized due to an unknown "
 "error."
@@ -3385,41 +3391,33 @@ msgstr ""
 "No s'ha pogut inicialitzar el diàleg d'edició de les connexions a causa d'un "
 "error desconegut."
 
-#: src/connection-editor/connection-helpers.c:581
+#: src/connection-editor/connection-helpers.c:595
 msgid "Could not create new connection"
 msgstr "No s'ha pogut crear la connexió nova"
 
-#: src/connection-editor/connection-helpers.c:744
+#: src/connection-editor/connection-helpers.c:758
 msgid "Connection delete failed"
 msgstr "No s'ha pogut suprimir la connexió"
 
-#: src/connection-editor/connection-helpers.c:792
+#: src/connection-editor/connection-helpers.c:806
 #, c-format
 msgid "Are you sure you wish to delete the connection %s?"
 msgstr "Segur que voleu suprimir la connexió %s?"
 
-#: src/connection-editor/gtk/menus.ui:6
-msgid "_New Connection"
-msgstr "Connexió _nova"
-
-#: src/connection-editor/gtk/menus.ui:13
-msgid "_Quit"
-msgstr "_Surt"
-
 #: src/connection-editor/ip4-routes-dialog.c:683
 #: src/connection-editor/ip6-routes-dialog.c:704
-#: src/connection-editor/page-ip4.c:1119 src/connection-editor/page-ip6.c:1121
+#: src/connection-editor/page-ip4.c:1096 src/connection-editor/page-ip6.c:1099
 msgid "Address"
 msgstr "Adreça"
 
 #: src/connection-editor/ip4-routes-dialog.c:702
-#: src/connection-editor/page-ip4.c:1138
+#: src/connection-editor/page-ip4.c:1115
 msgid "Netmask"
 msgstr "Màscara de xarxa"
 
 #: src/connection-editor/ip4-routes-dialog.c:721
 #: src/connection-editor/ip6-routes-dialog.c:742
-#: src/connection-editor/page-ip4.c:1157 src/connection-editor/page-ip6.c:1159
+#: src/connection-editor/page-ip4.c:1135 src/connection-editor/page-ip6.c:1138
 msgid "Gateway"
 msgstr "Passarel·la"
 
@@ -3429,7 +3427,7 @@ msgid "Metric"
 msgstr "Mètrica"
 
 #: src/connection-editor/ip6-routes-dialog.c:723
-#: src/connection-editor/page-ip6.c:1140
+#: src/connection-editor/page-ip6.c:1118
 msgid "Prefix"
 msgstr "Prefix"
 
@@ -3469,7 +3467,7 @@ msgstr ""
 "(no s'ha trobat el fitxer d'interfície d'usuari)."
 
 #: src/connection-editor/nm-connection-editor.c:568
-#: src/connection-editor/vpn-helpers.c:199
+#: src/connection-editor/vpn-helpers.c:194
 msgid "_Save"
 msgstr "_Desa"
 
@@ -3639,6 +3637,7 @@ msgid "Authenticate to delete the selected connection"
 msgstr "Autentiqueu-vos per a suprimir la connexió seleccionada"
 
 #: src/connection-editor/nm-connection-list.c:1051
+#, c-format
 msgid "Unrecognized connection type"
 msgstr "Tipus de connexió desconegut"
 
@@ -3843,9 +3842,9 @@ msgstr "No s'ha pogut carregar la interfície d'usuari general."
 #: src/connection-editor/page-infiniband.c:43
 msgid ""
 "This option locks this connection to the network device specified either by "
-"its interface name or permanent MAC or both. Examples: “ib0”, “80:00:00:48:"
-"fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65”, “ib0 (80:00:00:48:"
-"fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65)”"
+"its interface name or permanent MAC or both. Examples: “ib0”, "
+"“80:00:00:48:fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65”, “ib0 "
+"(80:00:00:48:fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65)”"
 msgstr ""
 "Aquesta opció bloqueja aquesta connexió al dispositiu de xarxa especificat "
 "bé pel seu nom d'interfície o per la MAC permanent o per ambdós. Exemples: "
@@ -3916,75 +3915,65 @@ msgstr "Servidors _DNS addicionals"
 msgid "Additional s_earch domains"
 msgstr "Dominis de _cerca addicionals"
 
-#: src/connection-editor/page-ip4.c:1019
+#: src/connection-editor/page-ip4.c:996
 #, c-format
 msgid "Editing IPv4 routes for %s"
 msgstr "Edició de les rutes IPv4 per a %s"
 
-#: src/connection-editor/page-ip4.c:1209
+#: src/connection-editor/page-ip4.c:1187
 msgid "IPv4 Settings"
 msgstr "Paràmetres IPv4"
 
-#: src/connection-editor/page-ip4.c:1211
+#: src/connection-editor/page-ip4.c:1189
 msgid "Could not load IPv4 user interface."
 msgstr "No s'ha pogut carregar la interfície d'usuari per a la connexió IPv4."
 
-#: src/connection-editor/page-ip4.c:1304
+#: src/connection-editor/page-ip4.c:1274
 #, c-format
 msgid "IPv4 address “%s” invalid"
 msgstr "Adreça IPv4 «%s» no vàlida"
 
-#: src/connection-editor/page-ip4.c:1312
+#: src/connection-editor/page-ip4.c:1282
 #, c-format
 msgid "IPv4 address netmask “%s” invalid"
 msgstr "Adreça IPv4 no vàlida de la màscara de xarxa «%s»"
 
-#: src/connection-editor/page-ip4.c:1321
+#: src/connection-editor/page-ip4.c:1291
 #, c-format
 msgid "IPv4 gateway “%s” invalid"
 msgstr "Passarel·la IPv4 «%s» no vàlida"
-
-#: src/connection-editor/page-ip4.c:1364
-#, c-format
-msgid "IPv4 DNS server “%s” invalid"
-msgstr "Servidor DNS IPv4 DNS «%s» no vàlid"
 
 #: src/connection-editor/page-ip6.c:173
 msgid "Automatic, DHCP only"
 msgstr "Automàtic, només DHCP"
 
-#: src/connection-editor/page-ip6.c:1022
+#: src/connection-editor/page-ip6.c:1000
 #, c-format
 msgid "Editing IPv6 routes for %s"
 msgstr "Edició de les rutes IPv6 per a %s"
 
-#: src/connection-editor/page-ip6.c:1211
+#: src/connection-editor/page-ip6.c:1190
 msgid "IPv6 Settings"
 msgstr "Paràmetres IPv6"
 
-#: src/connection-editor/page-ip6.c:1213
+#: src/connection-editor/page-ip6.c:1192
 msgid "Could not load IPv6 user interface."
 msgstr "No s'ha pogut carregar la interfície d'usuari per a la connexió IPv6."
 
-#: src/connection-editor/page-ip6.c:1308
+#: src/connection-editor/page-ip6.c:1288
 #, c-format
 msgid "IPv6 address “%s” invalid"
 msgstr "Adreça IPv6 «%s» no vàlida"
 
-#: src/connection-editor/page-ip6.c:1316
+#: src/connection-editor/page-ip6.c:1296
 #, c-format
 msgid "IPv6 prefix “%s” invalid"
 msgstr "Prefix IPv6 «%s» no vàlid"
 
-#: src/connection-editor/page-ip6.c:1325
+#: src/connection-editor/page-ip6.c:1305
 #, c-format
 msgid "IPv6 gateway “%s” invalid"
 msgstr "Passarel·la IPv6 «%s» no vàlida"
-
-#: src/connection-editor/page-ip6.c:1367
-#, c-format
-msgid "IPv6 DNS server “%s” invalid"
-msgstr "Servidor DNS IPv6 «%s» no vàlid"
 
 #: src/connection-editor/page-macsec.c:175
 msgid "Could not load MACsec user interface."
@@ -4142,6 +4131,7 @@ msgid "%s (via “%s”)"
 msgstr "%s (via «%s»)"
 
 #: src/connection-editor/page-vlan.c:411
+#, c-format
 msgid "New connection…"
 msgstr "Connexió nova…"
 
@@ -4241,10 +4231,12 @@ msgstr ""
 "connexió sense fil."
 
 #: src/connection-editor/page-wifi-security.c:597
+#, c-format
 msgid "missing SSID"
 msgstr "falta el SSID"
 
 #: src/connection-editor/page-wifi-security.c:603
+#, c-format
 msgid "Security not compatible with Ad-Hoc mode"
 msgstr "La seguretat no és compatible amb el mode Ad-Hoc"
 
@@ -4306,25 +4298,25 @@ msgstr "No s'ha pogut carregar la interfície d'usuari de WireGuard."
 msgid "WireGuard connection %d"
 msgstr "Connexió WireGuard %d"
 
-#: src/connection-editor/vpn-helpers.c:118
+#: src/connection-editor/vpn-helpers.c:113
 #, c-format
 msgid "A file named “%s” already exists."
 msgstr "Ja existeix un fitxer anomenat «%s»."
 
-#: src/connection-editor/vpn-helpers.c:120
+#: src/connection-editor/vpn-helpers.c:115
 msgid "_Replace"
 msgstr "_Reemplaça"
 
-#: src/connection-editor/vpn-helpers.c:122
+#: src/connection-editor/vpn-helpers.c:117
 #, c-format
 msgid "Do you want to replace %s with the VPN connection you are saving?"
 msgstr "Voleu reemplaçar %s per la connexió VPN que esteu desant?"
 
-#: src/connection-editor/vpn-helpers.c:158
+#: src/connection-editor/vpn-helpers.c:153
 msgid "Cannot export VPN connection"
 msgstr "No es pot exportar la connexió VPN"
 
-#: src/connection-editor/vpn-helpers.c:160
+#: src/connection-editor/vpn-helpers.c:155
 #, c-format
 msgid ""
 "The VPN connection “%s” could not be exported to %s.\n"
@@ -4335,7 +4327,7 @@ msgstr ""
 "\n"
 "Error: %s."
 
-#: src/connection-editor/vpn-helpers.c:195
+#: src/connection-editor/vpn-helpers.c:190
 msgid "Export VPN connection…"
 msgstr "Exporta una connexió VPN…"
 
@@ -4363,8 +4355,8 @@ msgstr "Ús:"
 msgid ""
 "This program is a component of NetworkManager (https://networkmanager.dev)."
 msgstr ""
-"Aquest programa és un component del NetworkManager (https://networkmanager."
-"dev)."
+"Aquest programa és un component del NetworkManager (https://"
+"networkmanager.dev)."
 
 #: src/main.c:31
 msgid ""
@@ -4424,6 +4416,7 @@ msgid "Home network (%s)"
 msgstr "Xarxa domèstica (%s)"
 
 #: src/mb-menu-item.c:129
+#, c-format
 msgid "Home network"
 msgstr "Xarxa domèstica"
 
@@ -4451,6 +4444,7 @@ msgid "Roaming network (%s)"
 msgstr "Xarxa itinerant (%s)"
 
 #: src/mb-menu-item.c:158
+#, c-format
 msgid "Roaming network"
 msgstr "Xarxa itinerant"
 
@@ -4489,6 +4483,20 @@ msgstr "Certificats PEM (*.pem, *.crt, *.cer)"
 #: src/utils/utils.c:546
 msgid "DER, PEM, or PKCS#12 private keys (*.der, *.pem, *.p12, *.key)"
 msgstr "Claus privades DER, PEM o PKCS#12 (*.der, *.pem, *.p12, *.key)"
+
+#~ msgid "NetworkManager"
+#~ msgstr "NetworkManager"
+
+#~ msgid "_Quit"
+#~ msgstr "_Surt"
+
+#, c-format
+#~ msgid "IPv4 DNS server “%s” invalid"
+#~ msgstr "Servidor DNS IPv4 DNS «%s» no vàlid"
+
+#, c-format
+#~ msgid "IPv6 DNS server “%s” invalid"
+#~ msgstr "Servidor DNS IPv6 «%s» no vàlid"
 
 #~ msgid "mW"
 #~ msgstr "mW"
