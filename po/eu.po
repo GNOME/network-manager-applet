@@ -8,9 +8,9 @@
 msgid ""
 msgstr "Project-Id-Version: network-manager-applet master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/network-manager-applet/issues\n"
-"POT-Creation-Date: 2022-11-17 11:44+0000\n"
-"PO-Revision-Date: 2023-04-09 10:00+0100\n"
-"Last-Translator: Asier Sarasua Garmendia <asiersarasua@ni.eus>\n"
+"POT-Creation-Date: 2026-01-21 16:15+0000\n"
+"PO-Revision-Date: 2026-12-26 10:00+0100\n"
+"Last-Translator: Asier Saratsua Garmendia <asiersarasua@ni.eus>\n"
 "Language-Team: Basque <librezale@librezale.eus>\n"
 "Language: eu\n"
 "MIME-Version: 1.0\n"
@@ -18,45 +18,27 @@ msgstr "Project-Id-Version: network-manager-applet master\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: nm-applet.desktop.in:3 src/applet-dialogs.c:724 src/applet.c:3166
-msgid "Network"
-msgstr "Sarea"
+#: nm-applet.desktop.in:2 src/applet.c:3293
+msgid "NetworkManager Applet"
+msgstr "NetworkManager miniaplikazioa"
 
-#: nm-applet.desktop.in:4
+#: nm-applet.desktop.in:3
 msgid "Manage your network connections"
 msgstr "Kudeatu sareko konexioak"
 
-#: nm-connection-editor.appdata.xml.in:7
-msgid "NetworkManager"
-msgstr "NetworkManager"
-
-#: nm-connection-editor.appdata.xml.in:8
-msgid "NetworkManager connection editor"
-msgstr "NetworkManager konexioen editorea"
-
-#: nm-connection-editor.appdata.xml.in:11
-msgid ""
-"NetworkManager is a system service for managing and configuring your network "
-"connections and devices."
-msgstr "NetworkManager zure sareko konexioak eta gailuak kudeatzeko eta konfiguratzeko sistema-zerbitzua da."
-
-#: nm-connection-editor.appdata.xml.in:13
-msgid ""
-"The nm-connection-editor program works with NetworkManager to create and "
-"edit existing connection profiles for NetworkManager."
-msgstr "Nm-connection-editor programak NetworkManager programarekin funtzionatzen du NetworkMager-en konexio-profilak sortzeko eta editatzeko."
-
-#: nm-connection-editor.appdata.xml.in:27
-msgid "The NetworkManager Developers"
-msgstr "NetworkManager-en garatzaileak"
-
-#: nm-connection-editor.desktop.in:3
+#: nm-connection-editor.desktop.in:2
+#: org.gnome.nm-connection-editor.metainfo.xml.in:7
 msgid "Advanced Network Configuration"
 msgstr "Sareen konfigurazio aurreratua"
 
-#: nm-connection-editor.desktop.in:4
+#: nm-connection-editor.desktop.in:3
 msgid "Manage and change your network connection settings"
 msgstr "Kudeatu eta aldatu sareko konexioen ezarpenak"
+
+#: nm-connection-editor.desktop.in:14
+#: src/connection-editor/ce-new-connection.ui:27
+msgid "New Connection"
+msgstr "Konexio berria"
 
 #: org.gnome.nm-applet.gschema.xml.in:6
 msgid "Disable connected notifications"
@@ -112,12 +94,42 @@ msgid ""
 msgstr "Ezarri hau TRUE (egia) gisa bereziki prestatutako sareen sorrera desgaitzeko miniaplikazioa erabiltzean."
 
 #: org.gnome.nm-applet.gschema.xml.in:36
+msgid "Suppress broadband device unlock prompt"
+msgstr "Kendu banda zabaleko gailua desblokeatzeko gonbita"
+
+#: org.gnome.nm-applet.gschema.xml.in:37
+msgid ""
+"Set to true to not prompt for PIN/PUK when providing it is required to "
+"unlock a broadband device."
+msgstr "Ezarri egia PIN/PUK gakorik ez eskatzeko banda zabaleko gailu bat desblokeatzeko halako bat ematea beharrezkoa denean."
+
+#: org.gnome.nm-applet.gschema.xml.in:41
 msgid "Show the applet in notification area"
 msgstr "Erakutsi miniaplikazioa jakinarazpenen arean"
 
-#: org.gnome.nm-applet.gschema.xml.in:37
+#: org.gnome.nm-applet.gschema.xml.in:42
 msgid "Set to FALSE to disable displaying the applet in the notification area."
 msgstr "Ezarri FALSE (faltsua) gisa miniaplikazioa jakinarazpenen arean erakustea desgaitzeko."
+
+#: org.gnome.nm-connection-editor.metainfo.xml.in:8
+msgid "NetworkManager connection editor"
+msgstr "NetworkManager konexioen editorea"
+
+#: org.gnome.nm-connection-editor.metainfo.xml.in:11
+msgid ""
+"NetworkManager is a system service for managing and configuring your network "
+"connections and devices."
+msgstr "NetworkManager zure sareko konexioak eta gailuak kudeatzeko eta konfiguratzeko sistema-zerbitzua da."
+
+#: org.gnome.nm-connection-editor.metainfo.xml.in:13
+msgid ""
+"The nm-connection-editor program works with NetworkManager to create and "
+"edit existing connection profiles for NetworkManager."
+msgstr "Nm-connection-editor programak NetworkManager programarekin funtzionatzen du NetworkMager-en konexio-profilak sortzeko eta editatzeko."
+
+#: org.gnome.nm-connection-editor.metainfo.xml.in:29
+msgid "The NetworkManager Developers"
+msgstr "NetworkManager-en garatzaileak"
 
 #: shared/nm-utils/nm-shared-utils.c:793
 #, c-format
@@ -165,14 +177,14 @@ msgstr "802.1X autentifikazioa"
 #: src/connection-editor/ce-page-wireguard.ui:41
 #: src/connection-editor/ce-ppp-auth-methods.ui:28
 #: src/connection-editor/connection-helpers.c:332
-#: src/connection-editor/connection-helpers.c:795
+#: src/connection-editor/connection-helpers.c:809
 #: src/connection-editor/nm-connection-editor.ui:197
 #: src/connection-editor/page-bluetooth.c:293
 #: src/connection-editor/page-mobile.c:530
 #: src/connection-editor/page-proxy.c:107
 #: src/connection-editor/page-team-port.c:192
-#: src/connection-editor/page-team.c:330
-#: src/connection-editor/vpn-helpers.c:198 src/gsm-unlock.ui:28
+#: src/connection-editor/page-team.c:329
+#: src/connection-editor/vpn-helpers.c:193 src/gsm-unlock.ui:28
 #: src/mobile-helpers.c:451
 msgid "_Cancel"
 msgstr "_Utzi"
@@ -185,15 +197,15 @@ msgstr "_Konektatu"
 msgid "_Network name"
 msgstr "_Sarearen izena"
 
-#: src/ap-menu-item.c:68
+#: src/ap-menu-item.c:67
 msgid "ad-hoc"
 msgstr "ad-hoc"
 
-#: src/ap-menu-item.c:73
+#: src/ap-menu-item.c:72
 msgid "secure."
 msgstr "segurua."
 
-#: src/ap-menu-item.c:77
+#: src/ap-menu-item.c:76
 msgid "insecure."
 msgstr "ez segurua."
 
@@ -210,45 +222,45 @@ msgstr "Okerreko PIN kodea. Jar zaitez hornitzailearekin harremanetan."
 msgid "Sending unlock code…"
 msgstr "Desblokeatzeko kodea bidaltzen…"
 
-#: src/applet-device-broadband.c:725 src/applet-dialogs.c:521
+#: src/applet-device-broadband.c:729 src/applet-dialogs.c:521
 #, c-format
 msgid "Mobile Broadband (%s)"
 msgstr "Bandazabal mugikorra (%s)"
 
-#: src/applet-device-broadband.c:727
+#: src/applet-device-broadband.c:731
 #: src/connection-editor/connection-helpers.c:95
 #: src/connection-editor/page-mobile.c:295
 msgid "Mobile Broadband"
 msgstr "Bandazabal mugikorra"
 
-#: src/applet-device-broadband.c:780 src/applet-device-bt.c:61
+#: src/applet-device-broadband.c:784 src/applet-device-bt.c:61
 #: src/applet-device-ethernet.c:107
 msgid "Available"
 msgstr "Erabilgarri"
 
 #. Default connection item
-#: src/applet-device-broadband.c:793
+#: src/applet-device-broadband.c:797
 msgid "New Mobile Broadband connection…"
 msgstr "Banda zabal mugikorreko konexio berria…"
 
-#: src/applet-device-broadband.c:809 src/applet-device-bt.c:75
-#: src/applet-device-ethernet.c:124 src/applet-device-wifi.c:1251
+#: src/applet-device-broadband.c:813 src/applet-device-bt.c:75
+#: src/applet-device-ethernet.c:124 src/applet-device-wifi.c:1269
 msgid "Connection Established"
 msgstr "Konektatuta"
 
-#: src/applet-device-broadband.c:810
+#: src/applet-device-broadband.c:814
 msgid "You are now connected to the Mobile Broadband network."
 msgstr "Banda zabal mugikorreko sarera konektatuta."
 
-#: src/applet-device-broadband.c:950 src/applet-device-broadband.c:956
+#: src/applet-device-broadband.c:954 src/applet-device-broadband.c:960
 msgid "Mobile Broadband network."
 msgstr "Banda zabal mugikorreko sarea."
 
-#: src/applet-device-broadband.c:951
+#: src/applet-device-broadband.c:955
 msgid "You are now registered on the home network."
 msgstr "Orain etxeko sarera harpidetuta zaude."
 
-#: src/applet-device-broadband.c:957
+#: src/applet-device-broadband.c:961
 msgid "You are now registered on a roaming network."
 msgstr "Orain sare ibiltarian harpidetuta zaude."
 
@@ -271,7 +283,7 @@ msgstr "“%s” banda zabal mugikorreko konexioa konfiguratzen…"
 msgid "User authentication required for mobile broadband connection “%s”…"
 msgstr "Erabiltzailearen autentifikazioa behar da “%s” banda zabal mugikorrera konektatzeko…"
 
-#: src/applet-device-bt.c:113 src/applet.c:2510 src/mobile-helpers.c:593
+#: src/applet-device-bt.c:113 src/applet.c:2512 src/mobile-helpers.c:593
 #, c-format
 msgid "Requesting a network address for “%s”…"
 msgstr "Sareko helbide bat eskatzen “%s” sareari…"
@@ -360,99 +372,99 @@ msgstr "Konektatu ezkutuko wifi sarera…"
 msgid "Create _New Wi-Fi Network…"
 msgstr "Sortu wifi sare berria…"
 
-#: src/applet-device-wifi.c:341
+#: src/applet-device-wifi.c:354
 msgid "(none)"
 msgstr "(bat ere ez)"
 
-#: src/applet-device-wifi.c:523 src/applet-device-wifi.c:1349
+#: src/applet-device-wifi.c:536 src/applet-device-wifi.c:1367
 msgid "Failed to add new connection"
 msgstr "Ezin izan da konexio berria gehitzean"
 
-#: src/applet-device-wifi.c:524
+#: src/applet-device-wifi.c:537
 msgid "Insufficient privileges."
 msgstr "Ez duzu nahiko pribilegiorik."
 
-#: src/applet-device-wifi.c:526 src/applet-device-wifi.c:1332
-#: src/applet-device-wifi.c:1352 src/applet.c:414 src/applet.c:497
+#: src/applet-device-wifi.c:539 src/applet-device-wifi.c:1350
+#: src/applet-device-wifi.c:1370 src/applet.c:414 src/applet.c:497
 msgid "Connection failure"
 msgstr "Konexioaren hutsegitea"
 
-#: src/applet-device-wifi.c:827
+#: src/applet-device-wifi.c:839
 #, c-format
 msgid "Wi-Fi Networks (%s)"
 msgstr "Wifi sareak (%s)"
 
-#: src/applet-device-wifi.c:829
+#: src/applet-device-wifi.c:841
 #, c-format
 msgid "Wi-Fi Network (%s)"
 msgstr "Wifi sarea (%s)"
 
-#: src/applet-device-wifi.c:831
+#: src/applet-device-wifi.c:843
 msgid "Wi-Fi Network"
 msgid_plural "Wi-Fi Networks"
 msgstr[0] "Wifi sarea"
 msgstr[1] "Wifi sareak"
 
-#: src/applet-device-wifi.c:860
+#: src/applet-device-wifi.c:872
 msgid "Wi-Fi is disabled"
 msgstr "Wifia desgaituta dago"
 
-#: src/applet-device-wifi.c:861
+#: src/applet-device-wifi.c:873
 msgid "Wi-Fi is disabled by hardware switch"
 msgstr "Hardwarearen aldatzaileak desgaitu du wifia"
 
-#: src/applet-device-wifi.c:887
+#: src/applet-device-wifi.c:899
 msgid "_Available networks"
 msgstr "Sare _erabilgarriak"
 
-#: src/applet-device-wifi.c:1066
+#: src/applet-device-wifi.c:1084
 msgid "Wi-Fi Networks Available"
 msgstr "Wifi sare erabilgarriak"
 
-#: src/applet-device-wifi.c:1067
+#: src/applet-device-wifi.c:1085
 msgid "Use the network menu to connect to a Wi-Fi network"
 msgstr "Erabili sarearen menua wifi sare batera konektatzeko"
 
-#: src/applet-device-wifi.c:1249
+#: src/applet-device-wifi.c:1267
 #, c-format
 msgid "You are now connected to the Wi-Fi network “%s”."
 msgstr "“%s” wifi sarera konektatuta."
 
-#: src/applet-device-wifi.c:1286
+#: src/applet-device-wifi.c:1304
 #, c-format
 msgid "Preparing Wi-Fi network connection “%s”…"
 msgstr "“%s” wifi sarearen konexioa prestatzen…"
 
-#: src/applet-device-wifi.c:1289
+#: src/applet-device-wifi.c:1307
 #, c-format
 msgid "Configuring Wi-Fi network connection “%s”…"
 msgstr "“%s” wifi sarearen konexioa konfiguratzen…"
 
-#: src/applet-device-wifi.c:1292
+#: src/applet-device-wifi.c:1310
 #, c-format
 msgid "User authentication required for Wi-Fi network “%s”…"
 msgstr "Erabiltzailearen autentifikazioa behar da “%s” wifi sarerako…"
 
-#: src/applet-device-wifi.c:1295
+#: src/applet-device-wifi.c:1313
 #, c-format
 msgid "Requesting a Wi-Fi network address for “%s”…"
 msgstr "Wifi sareko helbide bat eskatzen “%s” konexiorako…"
 
-#: src/applet-device-wifi.c:1306
+#: src/applet-device-wifi.c:1324
 #, c-format
 msgid "Wi-Fi network connection “%s” active: %s (%d%%)"
 msgstr "“%s” wifi sarearen konexioa aktiboa: %s (%%%d)"
 
-#: src/applet-device-wifi.c:1310
+#: src/applet-device-wifi.c:1328
 #, c-format
 msgid "Wi-Fi network connection “%s” active"
 msgstr "“%s” wifi sarearen konexioa aktibo dago"
 
-#: src/applet-device-wifi.c:1329
+#: src/applet-device-wifi.c:1347
 msgid "Failed to activate connection"
 msgstr "Huts egin du konexioa aktibatzean"
 
-#: src/applet-device-wifi.c:1330 src/applet-device-wifi.c:1350 src/applet.c:412
+#: src/applet-device-wifi.c:1348 src/applet-device-wifi.c:1368 src/applet.c:412
 #: src/applet.c:463 src/applet.c:495
 msgid "Unknown error"
 msgstr "Errore ezezaguna"
@@ -609,6 +621,10 @@ msgstr "IPv6"
 #: src/applet-dialogs.c:717 src/connection-editor/ce-page-wifi.ui:52
 msgid "Hotspot"
 msgstr "Wifigunea"
+
+#: src/applet-dialogs.c:724 src/applet.c:3169
+msgid "Network"
+msgstr "Sarea"
 
 #: src/applet-dialogs.c:735
 msgid "Password"
@@ -948,7 +964,7 @@ msgstr "_Gehitu VPN konexio bat…"
 msgid "NetworkManager is not running…"
 msgstr "NetworkManager ez da exekutatzen ari…"
 
-#: src/applet.c:1573 src/applet.c:2641
+#: src/applet.c:1573 src/applet.c:2644
 msgid "Networking disabled"
 msgstr "Sarea desgaituta"
 
@@ -986,60 +1002,57 @@ msgstr "Editatu konexioak…"
 msgid "_About"
 msgstr "Honi _buruz"
 
-#: src/applet.c:2161
+#: src/applet.c:2169
 #, c-format
 msgid "You are now connected to “%s”."
 msgstr "“%s” sarera konektatuta."
 
-#: src/applet.c:2201
+#: src/applet.c:2209
 msgid "Disconnected"
 msgstr "Deskonektatuta"
 
-#: src/applet.c:2202
+#: src/applet.c:2210
 msgid "The network connection has been disconnected."
 msgstr "Sareko konexioa deskonektatu egin da."
 
-#: src/applet.c:2504
+#: src/applet.c:2506
 #, c-format
 msgid "Preparing network connection “%s”…"
 msgstr "“%s” sareko konexioa prestatzen…"
 
-#: src/applet.c:2507
+#: src/applet.c:2509
 #, c-format
 msgid "User authentication required for network connection “%s”…"
 msgstr "Erabiltzailearen autentifikazioa behar da “%s” sareko konexiorako…"
 
-#: src/applet.c:2513
+#: src/applet.c:2515
 #, c-format
 msgid "Network connection “%s” active"
 msgstr "“%s” sareko konexioa aktibo"
 
-#: src/applet.c:2586
+#: src/applet.c:2588
 #, c-format
 msgid "Starting VPN connection “%s”…"
 msgstr "“%s” VPN konexioa hasieratzen…"
 
-#: src/applet.c:2589
+#: src/applet.c:2591
 #, c-format
 msgid "User authentication required for VPN connection “%s”…"
 msgstr "Erabiltzailearen autentifikazioa behar da “%s” VPN konexiorako…"
 
-#: src/applet.c:2592
+#: src/applet.c:2594
 #, c-format
 msgid "Requesting a VPN address for “%s”…"
 msgstr "Sareko helbide bat eskatzen VPN “%s” sareari…"
 
-#: src/applet.c:2595
+#: src/applet.c:2597
+#, c-format
 msgid "VPN connection active"
 msgstr "VPN konexioa aktiboa"
 
-#: src/applet.c:2645
+#: src/applet.c:2648
 msgid "No network connection"
 msgstr "Ez dago sareko konexiorik"
-
-#: src/applet.c:3280
-msgid "NetworkManager Applet"
-msgstr "NetworkManager miniaplikazioa"
 
 #: src/connection-editor/ce-ip4-routes.ui:88
 #: src/connection-editor/ce-ip6-routes.ui:88 src/connection-editor/ce-page.h:97
@@ -1068,7 +1081,7 @@ msgstr "_Gehitu"
 #: src/connection-editor/ce-page-ip6.ui:199
 #: src/connection-editor/ce-page-team.ui:262
 #: src/connection-editor/ce-page-wireguard.ui:617
-#: src/connection-editor/connection-helpers.c:796
+#: src/connection-editor/connection-helpers.c:810
 #: src/connection-editor/nm-connection-list.ui:101
 msgid "_Delete"
 msgstr "Ez_abatu"
@@ -1388,6 +1401,7 @@ msgstr "Lehentasunen taldeak"
 #: src/connection-editor/ce-page-dcb.ui:465 src/connection-editor/ce-page.c:111
 #: src/connection-editor/page-wifi.c:144 src/connection-editor/page-wifi.c:148
 #: src/connection-editor/page-wifi.c:169
+#, c-format
 msgid "default"
 msgstr "lehenetsia"
 
@@ -1979,10 +1993,10 @@ msgstr "IPv6 _pribatutasunaren hedapenak"
 msgid ""
 "If enabled, it makes the kernel generate a temporary IPv6 address in "
 "addition to the public one generated from MAC address. This enhances "
-"privacy, but could cause problems in some applications. If set to \"Default"
-"\", the value from NetworkManager global configuration is used. If that is "
-"also unset, use the kernel default value read from file \"/proc/sys/net/ipv6/"
-"conf/default/use_tempaddr\""
+"privacy, but could cause problems in some applications. If set to "
+"\"Default\", the value from NetworkManager global configuration is used. If "
+"that is also unset, use the kernel default value read from file \"/proc/sys/"
+"net/ipv6/conf/default/use_tempaddr\""
 msgstr "Gaituta badago, kernelak aldi baterako IPv6 helbide bat sortuko du, MAC helbidetik sortutako helbide publikoaz gain. Horrek pribatutasuna hobetzen du, baina arazoak eragin ditzake zenbait aplikaziotan. Balioa \"Lehenetsia\" bada, NetworkManager-en konfigurazio globalaren balioa erabiliko da. Horrez gain, ezarri gabe badago, erabili \"/proc/sys/net/ipv6/conf/default/use_tempaddr\" fitxategitik irakurritako balio lehenetsia."
 
 #: src/connection-editor/ce-page-ip6.ui:323
@@ -2223,8 +2237,8 @@ msgid "Ad_vanced…"
 msgstr "Aurreratua…"
 
 #: src/connection-editor/ce-page-team-port.ui:108
-msgid "Set by master"
-msgstr "Master bidez ezarria"
+msgid "Set by controller"
+msgstr "Kontrolatzaileak ezarria"
 
 #: src/connection-editor/ce-page-team-port.ui:112
 #: src/connection-editor/ce-page-team.ui:85
@@ -2635,8 +2649,8 @@ msgstr "Sistemaren lehentasuna, balioa izan daiteke 0-65535."
 #: src/connection-editor/ce-page-team.ui:960
 msgid ""
 "Specifies the minimum number of ports that must be active before asserting "
-"carrier in the master interface, value can be 1 – 255."
-msgstr "Interfaze nagusiaren operadorea aldarrikatu aurretik aktibo egon behar den gutxieneko ataken kopurua zehazten du, balioa izan daiteke 1-255."
+"carrier in the controller interface, value can be 1 – 255."
+msgstr "Kontrolatzaile-interfazearen operadorea aldarrikatu aurretik aktibo egon behar den gutxieneko ataken kopurua zehazten du, balioa izan daiteke 1-255."
 
 #: src/connection-editor/ce-page-team.ui:972
 msgid "This selects the policy of how the aggregators will be selected."
@@ -2881,75 +2895,79 @@ msgstr "desaktibatuta"
 msgid "unspecified error"
 msgstr "zehaztu gabeko errorea"
 
-#: src/connection-editor/ce-page.c:268
+#: src/connection-editor/ce-page.c:267 src/connection-editor/ce-page.c:271
 msgid "Preserve"
 msgstr "Mantendu"
 
-#: src/connection-editor/ce-page.c:269
+#: src/connection-editor/ce-page.c:268 src/connection-editor/ce-page.c:272
 msgid "Permanent"
 msgstr "Betiko"
 
-#: src/connection-editor/ce-page.c:270
+#: src/connection-editor/ce-page.c:269 src/connection-editor/ce-page.c:273
 msgid "Random"
 msgstr "Ausazkoa"
 
-#: src/connection-editor/ce-page.c:271
+#: src/connection-editor/ce-page.c:270 src/connection-editor/ce-page.c:274
 msgid "Stable"
 msgstr "Egonkorra"
 
 #: src/connection-editor/ce-page.c:275
+msgid "Stable per SSID"
+msgstr "Egonkorra SSIDaren arabera"
+
+#: src/connection-editor/ce-page.c:281
 msgid ""
 "The MAC address entered here will be used as hardware address for the "
 "network device this connection is activated on. This feature is known as MAC "
 "cloning or spoofing. Example: 00:11:22:33:44:55"
 msgstr "Hemen sartutako MAC helbidea erabiliko da konexio hau aktibatzen den sareko gailuaren hardwarearen helbide gisa. Eginbide hau MAC helbidea klonatzea edo iruzurtzea bezala ezagutzen da. Adibidea: 00:11:22:33:44:55"
 
-#: src/connection-editor/ce-page.c:315
+#: src/connection-editor/ce-page.c:321
 msgid "MAC address"
 msgstr "MAC helbidea"
 
-#: src/connection-editor/ce-page.c:315
+#: src/connection-editor/ce-page.c:321
 msgid "HW address"
 msgstr "HW helbidea"
 
-#: src/connection-editor/ce-page.c:318
+#: src/connection-editor/ce-page.c:324
 #, c-format
 msgid "invalid %s for %s (%s)"
 msgstr "%s baliogabea %s(r)entzat (%s)"
 
-#: src/connection-editor/ce-page.c:322
+#: src/connection-editor/ce-page.c:328
 #, c-format
 msgid "invalid %s (%s)"
 msgstr "%s baliogabea (%s)"
 
-#: src/connection-editor/ce-page.c:362
+#: src/connection-editor/ce-page.c:368
 #, c-format
 msgid "invalid interface-name for %s (%s): "
 msgstr "interfaze-izen baliogabea %s(r)entzat (%s): "
 
-#: src/connection-editor/ce-page.c:366
+#: src/connection-editor/ce-page.c:372
 #, c-format
 msgid "invalid interface-name (%s): "
 msgstr "interfaze-izen baliogabea (%s): "
 
-#: src/connection-editor/ce-page.c:545
+#: src/connection-editor/ce-page.c:551
 msgid "can’t parse device name"
 msgstr "ezin da gailu-izena analizatu"
 
-#: src/connection-editor/ce-page.c:563
+#: src/connection-editor/ce-page.c:569
 msgid "invalid hardware address"
 msgstr "hardware helbide baliogabea"
 
-#: src/connection-editor/ce-page.c:585
+#: src/connection-editor/ce-page.c:591
 #, c-format
 msgid "invalid %s (%s): "
 msgstr "%s baliogabea (%s): "
 
-#: src/connection-editor/ce-page.c:586 src/connection-editor/ce-page.c:591
+#: src/connection-editor/ce-page.c:592 src/connection-editor/ce-page.c:597
 msgid "device"
 msgstr "gailua"
 
-#: src/connection-editor/ce-page.c:590
+#: src/connection-editor/ce-page.c:596
 #, c-format
 msgid "invalid %s (%s) "
 msgstr "%s baliogabea (%s) "
@@ -3061,7 +3079,7 @@ msgid "Bond"
 msgstr "Lotu"
 
 #: src/connection-editor/connection-helpers.c:105
-#: src/connection-editor/page-team.c:1014
+#: src/connection-editor/page-team.c:1013
 msgid "Team"
 msgstr "Taldea"
 
@@ -3086,7 +3104,7 @@ msgid "WireGuard"
 msgstr "WireGuard"
 
 #: src/connection-editor/connection-helpers.c:112
-#: src/connection-editor/connection-helpers.c:422
+#: src/connection-editor/connection-helpers.c:426
 #: src/connection-editor/page-vpn.c:92
 msgid "VPN"
 msgstr "VPNa"
@@ -3107,71 +3125,63 @@ msgstr "VPN pluginak huts egin du VPN konexioa ongo inportatzean: "
 #: src/connection-editor/connection-helpers.c:329
 #: src/connection-editor/page-proxy.c:104
 #: src/connection-editor/page-team-port.c:189
-#: src/connection-editor/page-team.c:327
+#: src/connection-editor/page-team.c:326
 msgid "Select file to import"
 msgstr "Hautatu fitxategia inportatzeko"
 
 #: src/connection-editor/connection-helpers.c:333
 #: src/connection-editor/page-proxy.c:108
 #: src/connection-editor/page-team-port.c:193
-#: src/connection-editor/page-team.c:331
+#: src/connection-editor/page-team.c:330
 msgid "_Open"
 msgstr "_Ireki"
 
-#: src/connection-editor/connection-helpers.c:364
+#: src/connection-editor/connection-helpers.c:368
 msgid "Hardware"
 msgstr "Hardwarea"
 
-#: src/connection-editor/connection-helpers.c:391
+#: src/connection-editor/connection-helpers.c:395
 msgid "Virtual"
 msgstr "Birtuala"
 
-#: src/connection-editor/connection-helpers.c:540
-#: src/connection-editor/connection-helpers.c:542
+#: src/connection-editor/connection-helpers.c:554
+#: src/connection-editor/connection-helpers.c:556
 msgid "Import a saved VPN configuration…"
 msgstr "Inportatu gordetako VPNaren konfigurazioa…"
 
-#: src/connection-editor/connection-helpers.c:572
+#: src/connection-editor/connection-helpers.c:586
 msgid ""
 "The connection editor dialog could not be initialized due to an unknown "
 "error."
 msgstr "Ezin izan da konexioaren editorearen elkarrizketa-koadroa hasieratu errore ezezagun bat gertatu delako."
 
-#: src/connection-editor/connection-helpers.c:581
+#: src/connection-editor/connection-helpers.c:595
 msgid "Could not create new connection"
 msgstr "Ezin izan da konexio berria sortu"
 
-#: src/connection-editor/connection-helpers.c:744
+#: src/connection-editor/connection-helpers.c:758
 msgid "Connection delete failed"
 msgstr "Huts egin du konexioa ezabatzean"
 
-#: src/connection-editor/connection-helpers.c:792
+#: src/connection-editor/connection-helpers.c:806
 #, c-format
 msgid "Are you sure you wish to delete the connection %s?"
 msgstr "Ziur zaude %s konexioa ezabatu nahi duzula?"
 
-#: src/connection-editor/gtk/menus.ui:6
-msgid "_New Connection"
-msgstr "Konexio _berria"
-
-#: src/connection-editor/gtk/menus.ui:13
-msgid "_Quit"
-msgstr "I_rten"
-
 #: src/connection-editor/ip4-routes-dialog.c:683
 #: src/connection-editor/ip6-routes-dialog.c:704
-#: src/connection-editor/page-ip4.c:1119 src/connection-editor/page-ip6.c:1121
+#: src/connection-editor/page-ip4.c:1096 src/connection-editor/page-ip6.c:1099
 msgid "Address"
 msgstr "Helbidea"
 
 #: src/connection-editor/ip4-routes-dialog.c:702
-#: src/connection-editor/page-ip4.c:1138
+#: src/connection-editor/page-ip4.c:1115
 msgid "Netmask"
 msgstr "Sare-maskara"
 
 #: src/connection-editor/ip4-routes-dialog.c:721
 #: src/connection-editor/ip6-routes-dialog.c:742
-#: src/connection-editor/page-ip4.c:1157 src/connection-editor/page-ip6.c:1159
+#: src/connection-editor/page-ip4.c:1135 src/connection-editor/page-ip6.c:1138
 msgid "Gateway"
 msgstr "Atebidea"
 
@@ -3181,7 +3191,7 @@ msgid "Metric"
 msgstr "Metrika"
 
 #: src/connection-editor/ip6-routes-dialog.c:723
-#: src/connection-editor/page-ip6.c:1140
+#: src/connection-editor/page-ip6.c:1118
 msgid "Prefix"
 msgstr "Aurrizkia"
 
@@ -3219,7 +3229,7 @@ msgid ""
 msgstr "Konexioen editoreak ezin izan du beharrezko baliabide batzuk aurkitu (.ui fitxategia ez da aurkitu)."
 
 #: src/connection-editor/nm-connection-editor.c:568
-#: src/connection-editor/vpn-helpers.c:199
+#: src/connection-editor/vpn-helpers.c:194
 msgid "_Save"
 msgstr "_Gorde"
 
@@ -3379,6 +3389,7 @@ msgid "Authenticate to delete the selected connection"
 msgstr "Autentifikatu hautatutako konexioa ezabatzeko"
 
 #: src/connection-editor/nm-connection-list.c:1051
+#, c-format
 msgid "Unrecognized connection type"
 msgstr "Konexio mota ezezaguna"
 
@@ -3574,9 +3585,9 @@ msgstr "Ezin izan da erabiltzailearen interfaze nagusia kargatu."
 #: src/connection-editor/page-infiniband.c:43
 msgid ""
 "This option locks this connection to the network device specified either by "
-"its interface name or permanent MAC or both. Examples: “ib0”, “80:00:00:48:"
-"fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65”, “ib0 (80:00:00:48:"
-"fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65)”"
+"its interface name or permanent MAC or both. Examples: “ib0”, "
+"“80:00:00:48:fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65”, “ib0 "
+"(80:00:00:48:fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65)”"
 msgstr "Aukera honek sareko gailuaren konexioa blokeatzen du hemen sartutako bere interfaze izena, betirako MAC helbidea edo biak zehaztuta. Adibidez: “ib0”, “80:00:00:48:fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65”, “ib0 (80:00:00:48:fe:80:00:00:00:00:00:00:00:02:c9:03:00:00:0f:65)”"
 
 #: src/connection-editor/page-infiniband.c:134
@@ -3641,75 +3652,65 @@ msgstr "DNS _zerbitzari gehigarriak"
 msgid "Additional s_earch domains"
 msgstr "_Bilaketako domeinu gehigarriak"
 
-#: src/connection-editor/page-ip4.c:1019
+#: src/connection-editor/page-ip4.c:996
 #, c-format
 msgid "Editing IPv4 routes for %s"
 msgstr "%s(r)en IPv4 bideak editatzea"
 
-#: src/connection-editor/page-ip4.c:1209
+#: src/connection-editor/page-ip4.c:1187
 msgid "IPv4 Settings"
 msgstr "IPv4 ezarpenak"
 
-#: src/connection-editor/page-ip4.c:1211
+#: src/connection-editor/page-ip4.c:1189
 msgid "Could not load IPv4 user interface."
 msgstr "Ezin izan da IPv4rentzako erabiltzailearen interfazea kargatu."
 
-#: src/connection-editor/page-ip4.c:1304
+#: src/connection-editor/page-ip4.c:1274
 #, c-format
 msgid "IPv4 address “%s” invalid"
 msgstr "IPv4 “%s” helbideak ez du balio"
 
-#: src/connection-editor/page-ip4.c:1312
+#: src/connection-editor/page-ip4.c:1282
 #, c-format
 msgid "IPv4 address netmask “%s” invalid"
 msgstr "IPv4 “%s” helbidearen maskarak ez du balio"
 
-#: src/connection-editor/page-ip4.c:1321
+#: src/connection-editor/page-ip4.c:1291
 #, c-format
 msgid "IPv4 gateway “%s” invalid"
 msgstr "IPv4 “%s” atebideak ez du balio"
-
-#: src/connection-editor/page-ip4.c:1364
-#, c-format
-msgid "IPv4 DNS server “%s” invalid"
-msgstr "IPv4 “%s” DNS zerbitzariak ez du balio"
 
 #: src/connection-editor/page-ip6.c:173
 msgid "Automatic, DHCP only"
 msgstr "Automatikoa (DHCP soilik)"
 
-#: src/connection-editor/page-ip6.c:1022
+#: src/connection-editor/page-ip6.c:1000
 #, c-format
 msgid "Editing IPv6 routes for %s"
 msgstr "%s(r)en IPv6 bideak editatzea"
 
-#: src/connection-editor/page-ip6.c:1211
+#: src/connection-editor/page-ip6.c:1190
 msgid "IPv6 Settings"
 msgstr "IPv6 ezarpenak"
 
-#: src/connection-editor/page-ip6.c:1213
+#: src/connection-editor/page-ip6.c:1192
 msgid "Could not load IPv6 user interface."
 msgstr "Ezin izan da IPv6rentzako erabiltzailearen interfazea kargatu."
 
-#: src/connection-editor/page-ip6.c:1308
+#: src/connection-editor/page-ip6.c:1288
 #, c-format
 msgid "IPv6 address “%s” invalid"
 msgstr "IPv6 “%s” helbideak ez du balio"
 
-#: src/connection-editor/page-ip6.c:1316
+#: src/connection-editor/page-ip6.c:1296
 #, c-format
 msgid "IPv6 prefix “%s” invalid"
 msgstr "“%s” IPv6 aurrizkiak ez du balio"
 
-#: src/connection-editor/page-ip6.c:1325
+#: src/connection-editor/page-ip6.c:1305
 #, c-format
 msgid "IPv6 gateway “%s” invalid"
 msgstr "IPv6 “%s” atebideak ez du balio"
-
-#: src/connection-editor/page-ip6.c:1367
-#, c-format
-msgid "IPv6 DNS server “%s” invalid"
-msgstr "IPv6 “%s” DNS zerbitzariak ez du balio"
 
 #: src/connection-editor/page-macsec.c:175
 msgid "Could not load MACsec user interface."
@@ -3720,24 +3721,24 @@ msgstr "Ezin izan da MACsec erabiltzaile-interfazea kargatu."
 msgid "MACSEC connection %d"
 msgstr "MACSEC %d konexio"
 
-#: src/connection-editor/page-master.c:221
-#: src/connection-editor/page-master.c:232
+#: src/connection-editor/page-controller.c:221
+#: src/connection-editor/page-controller.c:232
 msgid "Duplicate ports"
 msgstr "Bikoiztu atakak"
 
-#: src/connection-editor/page-master.c:222
+#: src/connection-editor/page-controller.c:222
 #, c-format
 msgid "Ports “%s” and “%s” both apply to device “%s”"
 msgstr "“%s” eta “%s” atakak “%s” gailuari aplikatuko zaizkio"
 
-#: src/connection-editor/page-master.c:233
+#: src/connection-editor/page-controller.c:233
 #, c-format
 msgid ""
 "Ports “%s” and “%s” apply to different virtual ports (“%s” and “%s”) of the "
 "same physical device."
 msgstr "“%s” eta “%s” atakak gailu fisiko berdineko ataka birtual desberdinei aplikatuko zaizkie (“%s” eta “%s”)."
 
-#: src/connection-editor/page-master.c:357
+#: src/connection-editor/page-controller.c:357
 #, c-format
 msgid "%s port %d"
 msgstr "%s(r)en %d. ataka"
@@ -3824,7 +3825,7 @@ msgid "Could not load proxy user interface."
 msgstr "Ezin izan da proxy erabiltzailea interfazea kargatu."
 
 #: src/connection-editor/page-team-port.c:209
-#: src/connection-editor/page-team.c:347
+#: src/connection-editor/page-team.c:346
 msgid "Error: file doesn’t contain a valid JSON configuration"
 msgstr "Errorea: fitxategiak ez dauka baliozko JSON konfigurazioa"
 
@@ -3839,11 +3840,11 @@ msgstr "Taldearen ataka"
 msgid "Could not load team port user interface."
 msgstr "Ezin izan da taldearen atakaren erabiltzailearen interfazea kargatu."
 
-#: src/connection-editor/page-team.c:1017
+#: src/connection-editor/page-team.c:1016
 msgid "Could not load team user interface."
 msgstr "Ezin izan da taldearen UIa kargatu."
 
-#: src/connection-editor/page-team.c:1114
+#: src/connection-editor/page-team.c:1113
 #, c-format
 msgid "Team connection %d"
 msgstr "%d talde-konexioa"
@@ -3857,6 +3858,7 @@ msgid "%s (via “%s”)"
 msgstr "%s (“%s” bidez)"
 
 #: src/connection-editor/page-vlan.c:411
+#, c-format
 msgid "New connection…"
 msgstr "Konexio berria…"
 
@@ -3949,10 +3951,12 @@ msgid "Could not load Wi-Fi security user interface."
 msgstr "Ezin izan da wifiaren segurtasunerako erabiltzailearen interfazea kargatu."
 
 #: src/connection-editor/page-wifi-security.c:597
+#, c-format
 msgid "missing SSID"
 msgstr "falta da SSIDa"
 
 #: src/connection-editor/page-wifi-security.c:603
+#, c-format
 msgid "Security not compatible with Ad-Hoc mode"
 msgstr "Segurtasuna ez da Ad-hoc moduarekin bateragarria"
 
@@ -4008,25 +4012,25 @@ msgstr "Ezin izan da WireGuarden erabiltzaile-interfazea kargatu."
 msgid "WireGuard connection %d"
 msgstr "WireGuarden %d konexioa"
 
-#: src/connection-editor/vpn-helpers.c:118
+#: src/connection-editor/vpn-helpers.c:113
 #, c-format
 msgid "A file named “%s” already exists."
 msgstr "“%s” izeneko fitxategia badago lehendik ere."
 
-#: src/connection-editor/vpn-helpers.c:120
+#: src/connection-editor/vpn-helpers.c:115
 msgid "_Replace"
 msgstr "_Ordeztu"
 
-#: src/connection-editor/vpn-helpers.c:122
+#: src/connection-editor/vpn-helpers.c:117
 #, c-format
 msgid "Do you want to replace %s with the VPN connection you are saving?"
 msgstr "Nahi duzu %s gordetzen ari zaren VPN konexioarekin ordeztea?"
 
-#: src/connection-editor/vpn-helpers.c:158
+#: src/connection-editor/vpn-helpers.c:153
 msgid "Cannot export VPN connection"
 msgstr "Ezin da VPN konexioa esportatu"
 
-#: src/connection-editor/vpn-helpers.c:160
+#: src/connection-editor/vpn-helpers.c:155
 #, c-format
 msgid ""
 "The VPN connection “%s” could not be exported to %s.\n"
@@ -4036,7 +4040,7 @@ msgstr "The VPN connection “%s” could not be exported to %s.\n"
 "\n"
 "Error: %s."
 
-#: src/connection-editor/vpn-helpers.c:195
+#: src/connection-editor/vpn-helpers.c:190
 msgid "Export VPN connection…"
 msgstr "Esportatu VPN konexioa…"
 
@@ -4121,6 +4125,7 @@ msgid "Home network (%s)"
 msgstr "Etxeko sarea (%s)"
 
 #: src/mb-menu-item.c:129
+#, c-format
 msgid "Home network"
 msgstr "Etxeko sarea"
 
@@ -4148,6 +4153,7 @@ msgid "Roaming network (%s)"
 msgstr "Ibiltaritza sarea (%s)"
 
 #: src/mb-menu-item.c:158
+#, c-format
 msgid "Roaming network"
 msgstr "Ibiltaritza sarea"
 
@@ -4186,6 +4192,20 @@ msgstr "PEM ziurtagiriak (*.pem, *.crt, *.cer)"
 #: src/utils/utils.c:546
 msgid "DER, PEM, or PKCS#12 private keys (*.der, *.pem, *.p12, *.key)"
 msgstr "DER, PEM, edo PKCS#12 gako pribatuak (*.der, *.pem, *.p12, *.key)"
+
+#~ msgid "NetworkManager"
+#~ msgstr "NetworkManager"
+
+#~ msgid "_Quit"
+#~ msgstr "I_rten"
+
+#, c-format
+#~ msgid "IPv4 DNS server “%s” invalid"
+#~ msgstr "IPv4 “%s” DNS zerbitzariak ez du balio"
+
+#, c-format
+#~ msgid "IPv6 DNS server “%s” invalid"
+#~ msgstr "IPv6 “%s” DNS zerbitzariak ez du balio"
 
 #~ msgid "mW"
 #~ msgstr "mW"
